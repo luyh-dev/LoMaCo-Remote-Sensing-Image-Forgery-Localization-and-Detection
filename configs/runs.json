@@ -1,0 +1,60 @@
+[
+  {
+    "id": 2,
+    "name": "Fake-LoveDA",
+    "dataset": "Fake-LoveDA",
+    "primary": "model/Fake-LoveDA/Fake-LoveDA_primary.pt",
+    "review": "model/Fake-LoveDA/Fake-LoveDA_review.pt",
+    "similarity_range": [
+      0.9889707565307617,
+      0.9985982179641724
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Fake-Vaihingen",
+    "dataset": "Fake-Vaihingen",
+    "primary": "model/Fake-Vaihingen/Fake-Vaihingen_primary.pt",
+    "review": "model/Fake-Vaihingen/Fake-Vaihingen_review.pt",
+    "similarity_range": [
+      0.9769588232040405,
+      0.9981763601303101
+    ]
+  },
+  {
+    "id": 5,
+    "name": "HRCUS_fake",
+    "dataset": "HRCUS_fake",
+    "primary": "model/HRCUS_fake/HRCUS_fake_primary.pt",
+    "review": "model/HRCUS_fake/HRCUS_fake_review.pt",
+    "similarity_range": [
+      0.9900524973869324,
+      0.997969651222229
+    ],
+    "manifest": "configs/HRCUS_fake_manifest.json"
+  },
+  {
+    "id": 7,
+    "name": "RS-TOR_preliminary",
+    "dataset": "RS-TOR",
+    "primary": "model/RS-TOR/RS-TOR_preliminary_primary.pt",
+    "review": "model/RS-TOR/RS-TOR_preliminary_review.pt",
+    "similarity_range": [
+      0.9863996386528016,
+      0.9972387939691544
+    ],
+    "manifest": "configs/RS-TOR_manifest.json"
+  },
+  {
+    "id": 8,
+    "name": "RS-TOR_fixed50",
+    "dataset": "RS-TOR",
+    "primary": "model/RS-TOR/RS-TOR_fixed50_primary.pt",
+    "review": "model/RS-TOR/RS-TOR_fixed50_review.pt",
+    "similarity_range": [
+      0.9843645095825195,
+      0.9972380995750427
+    ],
+    "manifest": "configs/RS-TOR_manifest.json"
+  }
+]
