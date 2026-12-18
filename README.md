@@ -133,9 +133,6 @@ The current release provides the following components.
 | Candidate extraction and within-image reference retrieval | [reference_detection.py](src/model/fldcf/reference_detection.py) |
 | Forensic feature comparison and image classification | [mircd_classifier_v2.py](src/model/fldcf/mircd_classifier_v2.py) |
 
-> [!NOTE]
-> The example above runs the encoder and fusion module only. The base localizer in `m2sformer_rs.py` also contains prior and difficulty-guidance branches that LoMaCo omits. End-to-end training and evaluation require additional scripts, configuration files and trained weights that are not included in this release.
-
 ## Qualitative Results
 
 **Small-object removal on RS-TOR**
